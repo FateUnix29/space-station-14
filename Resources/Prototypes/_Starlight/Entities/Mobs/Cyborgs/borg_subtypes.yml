@@ -90,6 +90,20 @@
       spriteNoMindState: engi_e_r
       spriteToggleLightState: engi_l
       inventoryTemplateId: borg
+
+- type: entity
+  parent: BorgEngineerSubtypeBase
+  id: BorgEngineerSubtypeTallborgK4T
+  name: K4T Engineering
+  components:
+    - type: BorgSubtypeDefinition
+      spritePath: _Starlight/Mobs/Silicon/Chassis/tallborgs/tallborgs-engi/k4t_engi.rsi
+      spriteBodyState: borg
+      spriteHasMindState: borg_e
+      spriteNoMindState: borg_e_r
+      spriteToggleLightState: borg_l
+      inventoryTemplateId: Tallborg
+
 # region Generic
 
 - type: entity
@@ -143,6 +157,7 @@
       spriteNoMindState: borg_e_r
       spriteToggleLightState: borg_l
       inventoryTemplateId: borg
+
 # region Janitor
 
 - type: entity
@@ -235,6 +250,20 @@
       spriteNoMindState: jani_e_r
       spriteToggleLightState: jani_l
       inventoryTemplateId: borg
+
+- type: entity
+  parent: BorgJanitorSubtypeBase
+  id: BorgJanitorSubtypeTallborgK4T
+  name: K4T Janitor
+  components:
+    - type: BorgSubtypeDefinition
+      spritePath: _Starlight/Mobs/Silicon/Chassis/tallborgs/tallborgs-jani/k4t_jani.rsi
+      spriteBodyState: borg
+      spriteHasMindState: borg_e
+      spriteNoMindState: borg_e_r
+      spriteToggleLightState: borg_l
+      inventoryTemplateId: Tallborg
+
 # region Medical
 
 - type: entity
@@ -340,6 +369,20 @@
       spriteNoMindState: medi_e_r
       spriteToggleLightState: medi_l
       inventoryTemplateId: borg
+
+- type: entity
+  parent: BorgMedicalSubtypeBase
+  id: BorgMedicalSubtypeTallborgK4T
+  name: K4T Medical
+  components:
+    - type: BorgSubtypeDefinition
+      spritePath: _Starlight/Mobs/Silicon/Chassis/tallborgs/tallborgs-med/k4t_med.rsi
+      spriteBodyState: borg
+      spriteHasMindState: borg_e
+      spriteNoMindState: borg_e_r
+      spriteToggleLightState: borg_l
+      inventoryTemplateId: Tallborg
+
 # region Mining(Salvage)
 
 - type: entity
@@ -445,6 +488,20 @@
       spriteNoMindState: mining_e_r
       spriteToggleLightState: mining_l
       inventoryTemplateId: borg
+
+- type: entity
+  parent: BorgMiningSubtypeBase
+  id: BorgMiningSubtypeTallborgK4T
+  name: K4T Salvage
+  components:
+    - type: BorgSubtypeDefinition
+      spritePath: _Starlight/Mobs/Silicon/Chassis/tallborgs/tallborgs-salv/k4t_salv.rsi
+      spriteBodyState: borg
+      spriteHasMindState: borg_e
+      spriteNoMindState: borg_e_r
+      spriteToggleLightState: borg_l
+      inventoryTemplateId: Tallborg
+
 # region Service
 
 - type: entity
@@ -556,6 +613,20 @@
       spriteNoMindState: service_e_r
       spriteToggleLightState: service_l
       inventoryTemplateId: borg
+
+- type: entity
+  parent: BorgServiceSubtypeBase
+  id: BorgServiceSubtypeTallborgK4T
+  name: K4T Service
+  components:
+    - type: BorgSubtypeDefinition
+      spritePath: _Starlight/Mobs/Silicon/Chassis/tallborgs/tallborgs-service/k4t_service.rsi
+      spriteBodyState: borg
+      spriteHasMindState: borg_e
+      spriteNoMindState: borg_e_r
+      spriteToggleLightState: borg_l
+      inventoryTemplateId: Tallborg
+
 # region Security
 
 - type: entity
@@ -635,6 +706,19 @@
       spriteNoMindState: heavy_e_r
       spriteToggleLightState: heavy_l
       inventoryTemplateId: borg
+
+- type: entity # can't even get a sec borg usually, but someone told me to add this, so why not
+  parent: BorgSecuritySubtypeBase
+  id: BorgSecuritySubtypeTallborgK4T
+  name: K4T Security
+  components:
+    - type: BorgSubtypeDefinition
+      spritePath: _Starlight/Mobs/Silicon/Chassis/tallborgs/tallborgs-sec/k4t_sec.rsi
+      spriteBodyState: borg
+      spriteHasMindState: borg_e
+      spriteNoMindState: borg_e_r
+      spriteToggleLightState: borg_l
+      inventoryTemplateId: Tallborg
 
 # region Cargo
 
@@ -727,6 +811,20 @@
       spriteNoMindState: cargo_e_r
       spriteToggleLightState: cargo_l
       inventoryTemplateId: borg
+
+- type: entity
+  parent: BorgCargoSubtypeBase
+  id: BorgCargoSubtypeTallborgK4T
+  name: K4T Cargo
+  components:
+    - type: BorgSubtypeDefinition
+      spritePath: _Starlight/Mobs/Silicon/Chassis/tallborgs/tallborgs-cargo/k4t_cargo.rsi
+      spriteBodyState: borg
+      spriteHasMindState: borg_e
+      spriteNoMindState: borg_e_r
+      spriteToggleLightState: borg_l
+      inventoryTemplateId: Tallborg
+
 # region Purrfus
 
 - type: entity

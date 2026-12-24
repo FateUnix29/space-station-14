@@ -1,7 +1,7 @@
 {
   "version": 1,
   "license": "CC-BY-SA-3.0",
-  "copyright": "Taken from Bubberstation at https://github.com/Bubberstation/Bubberstation/blob/5fff2984b7505100281c78881722f565c416b645/modular_skyrat/modules/borgs/icons/tallrobot_med.dmi",
+  "copyright": "Taken from Bubberstation at https://github.com/Bubberstation/Bubberstation/blob/5fff2984b7505100281c78881722f565c416b645/modular_skyrat/modules/borgs/icons/tallrobot_med.dmi, borg.png, borg_e.png, borg_e_r.png, and borg_l.png offset by Navolite",
   "size": {
     "x": 32,
     "y": 64
